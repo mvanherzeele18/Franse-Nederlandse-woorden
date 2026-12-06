@@ -3,7 +3,7 @@ import { christmasConfig } from "./christmas2026.js";
 
 const HALLOWEEN_START = new Date("2026-09-24T00:00:00");
 const HALLOWEEN_END = new Date("2026-11-07T23:59:59");
-const CHRISTMAS_START = new Date("2026-12-01T00:00:00");
+const CHRISTMAS_START = new Date("2027-01-15T00:00:00");
 const CHRISTMAS_END = new Date("2027-01-15T23:59:59");
 
 const CHRISTMAS_TEST_ADMINS = [
